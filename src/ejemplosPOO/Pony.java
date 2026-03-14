@@ -12,7 +12,7 @@ public class Pony extends Caballo{
     }
 
     public void hacerSonido(){
-        System.out.println(" el animal  "+getNombre()+"  relincha con gracia y belleza ");
+        System.out.println(" el animal  "+getNombre()+"  ya no relincha ");
     }
 
 }
